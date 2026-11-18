@@ -6,25 +6,25 @@ cask "cw" do
     end
   end
 
-  version "0.16.0"
+  version "0.17.0"
 
   on_macos do
     on_arm do
-      sha256 "04e345f09929e7ca53a8a077f9c028a099528eea916663fcda9a479a196d7204"
+      sha256 "ccdccd04317df28598065f7a6cba4893961f3b4e0ca54b2fcd89580464333834"
       url "https://github.com/kingswady/cwcli/releases/download/v#{version}/cw_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0fae9f29c6d3fe811d629fd25a828c2a2c4a6e294414293ecb64b5acc8790c44"
+      sha256 "720bbf5d1b389107251d20146d7e911e8fdd354586e165ce232b4318b80330d3"
       url "https://github.com/kingswady/cwcli/releases/download/v#{version}/cw_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "444a53201877ffe68fe783041ad5032aab56b160caf8ddefabf90df10b10666c"
+      sha256 "6ebef2a815f2fe6d4d0d6d593017748c04a018824f023ee2325917b484f99cc1"
       url "https://github.com/kingswady/cwcli/releases/download/v#{version}/cw_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "78ca961a9fdf249eee5b33915c2e62384d9f1ae36137d5d58121d659c7fc8750"
+      sha256 "8efcc62668de0d4615944cd45ebeec00ca448c87fd06d0ec8bd7e56b9b2d2b40"
       url "https://github.com/kingswady/cwcli/releases/download/v#{version}/cw_linux_amd64.tar.gz"
     end
   end
